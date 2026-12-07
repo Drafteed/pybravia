@@ -21,8 +21,8 @@ source = "https://github.com/Drafteed/pybravia"
 [dependency-groups]
 dev = [
   "ruff==0.17.6",
-  "prek==0.5.12",
-  "ty==0.0.112",
+  "prek==0.6.0",
+  "ty==1.1.0",
 ]
 test = [
   "pytest==9.2.0",
